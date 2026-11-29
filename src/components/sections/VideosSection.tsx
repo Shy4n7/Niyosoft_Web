@@ -9,6 +9,13 @@ type Reel = { slug: string; title: string; text: string; width: number; height: 
 /** Short vertical reels. Files live in public/videos/<slug>.mp4 with a <slug>.webp poster. */
 const reels: readonly Reel[] = [
   {
+    slug: "shop-film",
+    title: "Smart software for shops",
+    text: "No more paper bills, lost bills or late payments. Billing, inventory, apps and online ordering for wholesale shops.",
+    width: 720,
+    height: 1280,
+  },
+  {
     slug: "billing-reel",
     title: "Bill in seconds",
     text: "From hand-written bills and hour-long account closing to GST-ready bills sent on WhatsApp.",
@@ -48,7 +55,7 @@ export function VideosSection() {
           accent="motion"
           intro="Short videos on the problems we solve and how we solve them."
         />
-        <ul className="mx-auto mt-12 grid max-w-sm gap-6 sm:max-w-5xl sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mx-auto mt-12 grid max-w-sm gap-6 sm:max-w-3xl sm:grid-cols-2 lg:max-w-none lg:grid-cols-4">
           {reels.map((reel, index) => (
             <li key={reel.slug}>
               <Reveal delay={index * 120} className="flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white">
