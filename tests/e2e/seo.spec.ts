@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 const pages = [
-  { path: "/", title: /^Niyosoft Technologies \| Software, Apps & IT Services in Pollachi$/ },
+  { path: "/", title: /^Niyosoft Technologies \| Software, Apps & IT Services$/ },
   { path: "/projects/", title: /^Projects \| Niyosoft Technologies$/ },
   { path: "/privacy/", title: /^Privacy Policy \| Niyosoft Technologies$/ },
   { path: "/terms/", title: /^Terms of Service \| Niyosoft Technologies$/ },
