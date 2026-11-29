@@ -1,3 +1,4 @@
+import { VideoJsonLd } from "@/components/JsonLd";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { ClientsSection } from "@/components/sections/ClientsSection";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -9,6 +10,7 @@ import { VideosSection } from "@/components/sections/VideosSection";
 export default function HomePage() {
   return (
     <>
+      <VideoJsonLd />
       <Hero />
       <ServicesSection />
       <AboutSection />

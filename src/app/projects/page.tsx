@@ -1,3 +1,4 @@
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
 import { ContactBand } from "@/components/ContactBand";
 import { Icon } from "@/components/Icon";
 import { PageHeader } from "@/components/PageHeader";
@@ -19,6 +20,7 @@ const features = [
 export default function ProjectsPage() {
   return (
     <>
+      <BreadcrumbJsonLd name="Projects" path="/projects/" />
       <PageHeader eyebrow="Projects" title="Our work" intro="We measure our work by the problems it removes for the businesses we build for." />
       <article className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <div className="rounded-3xl border border-navy/10 bg-white p-6 sm:p-10">

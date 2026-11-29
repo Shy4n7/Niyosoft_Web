@@ -1,42 +1,9 @@
 "use client";
 
 import type { SyntheticEvent } from "react";
+import { reels } from "@/lib/videos";
 import { Reveal } from "../Reveal";
 import { SectionHeading } from "./SectionHeading";
-
-type Reel = { slug: string; title: string; text: string; width: number; height: number };
-
-/** Short vertical reels. Files live in public/videos/<slug>.mp4 with a <slug>.webp poster. */
-const reels: readonly Reel[] = [
-  {
-    slug: "shop-film",
-    title: "Smart software for shops",
-    text: "No more paper bills, lost bills or late payments. Billing, inventory, apps and online ordering for wholesale shops.",
-    width: 720,
-    height: 1280,
-  },
-  {
-    slug: "billing-reel",
-    title: "Bill in seconds",
-    text: "From hand-written bills and hour-long account closing to GST-ready bills sent on WhatsApp.",
-    width: 720,
-    height: 1280,
-  },
-  {
-    slug: "one-system-reel",
-    title: "One reliable system",
-    text: "Billing, stock, payments, ordering, apps, websites, automation and AI, all working together.",
-    width: 720,
-    height: 1280,
-  },
-  {
-    slug: "how-we-work-reel",
-    title: "From problem to product",
-    text: "We start with the problem, not the technology, then build, launch and train your team.",
-    width: 478,
-    height: 850,
-  },
-];
 
 /** Pause every other reel when one starts, so only one plays at a time. */
 function pauseOthers(event: SyntheticEvent<HTMLVideoElement>) {

@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
 const pages = [
   { path: "/", title: /^Niyosoft Technologies \| Software, Apps & IT Services$/ },
@@ -6,6 +6,8 @@ const pages = [
   { path: "/privacy/", title: /^Privacy Policy \| Niyosoft Technologies$/ },
   { path: "/terms/", title: /^Terms of Service \| Niyosoft Technologies$/ },
 ];
+
+type JsonNode = { "@type": string; [key: string]: any }; // eslint-disable-line @typescript-eslint/no-explicit-any
 
 test.describe("SEO", () => {
   for (const { path, title } of pages) {
@@ -20,14 +22,45 @@ test.describe("SEO", () => {
     });
   }
 
-  test("JSON-LD describes the local business", async ({ page }) => {
-    await page.goto("/");
-    const raw = await page.locator("script[type='application/ld+json']").textContent();
-    const data = JSON.parse(raw ?? "{}");
+  async function structuredData(page: Page) {
+    const scripts = await page.locator("script[type='application/ld+json']").allTextContents();
+    return scripts.flatMap((raw) => {
+      const data = JSON.parse(raw);
+      return data["@graph"] ?? [data];
+    }) as JsonNode[];
+  }
 
-    expect(data["@type"]).toBe("LocalBusiness");
-    expect(data.name).toBe("Niyosoft Technologies");
-    expect(data.address.addressLocality).toBe("Pollachi");
+  test("JSON-LD describes the local business, website and services", async ({ page }) => {
+    await page.goto("/");
+    const nodes = await structuredData(page);
+
+    const business = nodes.find((node) => node["@type"] === "LocalBusiness");
+    expect(business?.name).toBe("Niyosoft Technologies");
+    expect(business?.address.addressLocality).toBe("Pollachi");
+    expect(business?.hasOfferCatalog.itemListElement.length).toBeGreaterThanOrEqual(9);
+    expect(nodes.some((node) => node["@type"] === "WebSite")).toBe(true);
+  });
+
+  test("home page lists every video as a VideoObject with real files", async ({ page, request }) => {
+    await page.goto("/");
+    const videos = (await structuredData(page)).filter((node) => node["@type"] === "VideoObject");
+
+    expect(videos).toHaveLength(4);
+    for (const video of videos) {
+      expect(video.name).toBeTruthy();
+      expect(video.uploadDate).toBeTruthy();
+      for (const url of [video.contentUrl, video.thumbnailUrl] as string[]) {
+        const response = await request.get(new URL(url).pathname);
+        expect(response.ok(), url).toBe(true);
+      }
+    }
+  });
+
+  test("projects page has a breadcrumb trail", async ({ page }) => {
+    await page.goto("/projects/");
+    const crumbs = (await structuredData(page)).find((node) => node["@type"] === "BreadcrumbList");
+
+    expect(crumbs?.itemListElement.map((item: { name: string }) => item.name)).toEqual(["Home", "Projects"]);
   });
 
   test("sitemap lists every page and robots points to it", async ({ request }) => {
