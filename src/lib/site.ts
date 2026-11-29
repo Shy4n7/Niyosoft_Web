@@ -110,5 +110,6 @@ export const navLinks: readonly NavLink[] = [
   { href: "/#services", label: "Services", section: "services" },
   { href: "/projects/", label: "Projects" },
   { href: "/#about", label: "About Us", section: "about" },
+  { href: "/#videos", label: "Videos", section: "videos" },
   { href: "/#contact", label: "Contact", section: "contact" },
 ];
