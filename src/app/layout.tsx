@@ -25,16 +25,16 @@ const jakarta = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | Software, Apps & IT Services in Pollachi`, template: `%s | ${site.name}` },
+  title: { default: `${site.name} | Software, Apps & IT Services`, template: `%s | ${site.name}` },
   description: site.description,
   keywords: [
     "Niyosoft Technologies",
-    "software company Pollachi",
-    "mobile app development Coimbatore",
-    "website development Pollachi",
+    "software company",
+    "mobile app development",
+    "website development",
     "online ordering app",
     "payment gateway integration",
-    "IT support Pollachi",
+    "IT support",
   ],
   authors: [{ name: site.name }],
   alternates: { canonical: "/" },

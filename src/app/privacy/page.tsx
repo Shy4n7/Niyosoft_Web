@@ -12,5 +12,5 @@ const sections = [
 ] as const;
 
 export default function PrivacyPage() {
-  return <LegalPage title="Privacy Policy" updated="11 November 2026" sections={sections} />;
+  return <LegalPage title="Privacy Policy" updated="2026" sections={sections} />;
 }
