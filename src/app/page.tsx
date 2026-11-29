@@ -4,6 +4,7 @@ import { ContactSection } from "@/components/sections/ContactSection";
 import { Hero } from "@/components/sections/Hero";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
+import { VideosSection } from "@/components/sections/VideosSection";
 
 export default function HomePage() {
   return (
@@ -13,6 +14,7 @@ export default function HomePage() {
       <AboutSection />
       <ClientsSection />
       <ProcessSection />
+      <VideosSection />
       <ContactSection />
     </>
   );
