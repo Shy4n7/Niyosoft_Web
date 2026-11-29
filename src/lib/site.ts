@@ -96,7 +96,7 @@ export const developers: readonly TeamMember[] = [
   },
   {
     name: "Karthikeyan V",
-    role: "SAP role: "ERP Consultant & Web Developer" ERP Consultant, Web Developer",
+    role: "SAP & ERP Consultant, Web Developer",
     photo: "/images/karthikeyan-v.webp",
     bio: "Karthikeyan brings over 26 years of business experience, from pharmaceutical sales and insurance sales management to SAP Sales and Distribution consulting at VGN Projects, Chennai. At Niyosoft he connects what a business needs with what the software does, drawing on ERP, Tally and order-to-cash know-how along with Python, HTML, CSS and JavaScript. That helps us build billing, inventory and ordering systems that fit how shops and traders really work.",
   },
