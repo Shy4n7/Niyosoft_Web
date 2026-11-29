@@ -94,6 +94,12 @@ export const developers: readonly TeamMember[] = [
     photo: "/images/radha-krishnan.webp",
     bio: "Radha keeps projects on track as Scrum Master, running sprints and keeping the team and clients in step. As an ETL and AI Prompt Analyst, he moves and prepares business data and designs the prompts behind our AI tools.",
   },
+  {
+    name: "Karthikeyan V",
+    role: "SAP & ERP Consultant, Web Developer",
+    photo: "/images/karthikeyan-v.webp",
+    bio: "Karthikeyan brings over 26 years of business experience, from pharmaceutical sales and insurance sales management to SAP Sales and Distribution consulting at VGN Projects, Chennai. At Niyosoft he connects what a business needs with what the software does, drawing on ERP, Tally and order-to-cash know-how along with Python, HTML, CSS and JavaScript. That helps us build billing, inventory and ordering systems that fit how shops and traders really work.",
+  },
 ];
 
 export const fullAddress = `${site.address.street}, ${site.address.locality}, ${site.address.district}, ${site.address.region} ${site.address.postalCode}`;
