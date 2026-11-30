@@ -131,6 +131,11 @@ const options = [
     front: `<div class="card square q-front" id="q-front"><div class="frame"></div>${lockup(16)}<div class="est">EST. 2021</div></div>`,
     back: `<div class="card square q-back" id="q-back"><h1>Niyosoft Technologies</h1><div class="role">Software, apps &amp; IT services</div><div class="hair"></div><p class="lines"><b>+91 79041 53087</b> &nbsp;|&nbsp; +91 73394 56476<br>niyosofttechnologies@gmail.com<br>niyosoft.in</p><p class="addr">2/281A, Selvaganapathy Nagar, Unjavelampatti,<br>Pollachi, Coimbatore, Tamil Nadu 642003</p><img class="q" src="assets/qr.svg" alt="QR code for niyosoft.in"></div>`,
   },
+  {
+    id: 'r', title: 'Option R: Final (stacked logo, navy back)', note: 'Your chosen design: NIYOSOFT TECHNOLOGIES under the N, slim blue edge, navy back with contacts only.',
+    front: `<div class="card r-front" id="r-front">${lockup(17)}<div class="edge"></div></div>`,
+    back: `<div class="card r-back" id="r-back"><div class="col">${contacts()}</div>${qr('r')}</div>`,
+  },
 ];
 
 const css = `
@@ -433,6 +438,19 @@ const css = `
   .q-back .lines { font-size: 2.3mm; line-height: 1.5; color: var(--ink); }
   .q-back .addr { font-size: 2.05mm; line-height: 1.4; color: var(--slate); margin-top: 1.4mm; }
   .q-back .q { position: absolute; left: 50%; bottom: 5.5mm; width: 13mm; height: 13mm; margin-left: -6.5mm; }
+
+  /* R final */
+  .r-front { background: #fff; display: flex; align-items: center; justify-content: center; padding-right: 3.5mm; }
+  .r-front .edge { position: absolute; right: 0; top: 0; bottom: 0; width: 3.5mm; background: linear-gradient(180deg, var(--brand), var(--sky)); }
+  .r-back { background: var(--ink); color: #fff; }
+  .r-back .col { position: absolute; left: 7mm; top: 50%; transform: translateY(-50%); }
+  .r-back .contacts { font-size: 2.75mm; row-gap: 1.7mm; }
+  .r-back .contacts li { grid-template-columns: 3.8mm 1fr; }
+  .r-back .contacts svg { stroke: var(--sky); width: 2.7mm; height: 2.7mm; }
+  .r-back .contacts .addr { color: rgb(255 255 255 / .72); font-size: 2.25mm; }
+  .r-back .qr.r { right: 7mm; bottom: auto; top: 50%; transform: translateY(-50%); background: #fff; padding: 1.2mm; border-radius: 1.3mm; }
+  .r-back .qr img { width: 14.5mm; height: 14.5mm; }
+  .r-back .qr span { display: none; }
 `;
 
 const html = `<!doctype html>
