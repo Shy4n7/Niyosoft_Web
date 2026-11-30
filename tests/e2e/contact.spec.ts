@@ -38,13 +38,13 @@ test.describe("Contact", () => {
     }
   });
 
-  test("office address and map are shown", async ({ page }) => {
+  test("office address is shown and there is no embedded map", async ({ page }) => {
     const home = new HomePage(page);
     await home.goto("#contact");
     const contact = home.section("contact");
 
     await expect(contact.locator("address")).toContainText("Pollachi");
-    await expect(contact.locator("iframe[title*='Google Maps']")).toHaveAttribute("src", /google\.com\/maps.*output=embed/);
+    await expect(page.locator("iframe")).toHaveCount(0);
   });
 
   test("floating WhatsApp button is always available and back-to-top appears after scrolling", async ({ page }) => {

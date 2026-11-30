@@ -1,11 +1,9 @@
-import { fullAddress, site } from "@/lib/site";
+import { site } from "@/lib/site";
 import { CopyButton } from "../CopyButton";
 import { EmailText } from "../EmailText";
 import { Icon } from "../Icon";
 import { Reveal } from "../Reveal";
 import { SectionHeading } from "./SectionHeading";
-
-const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(fullAddress)}&output=embed`;
 
 const phones = [
   { value: site.phone, href: site.phoneHref },
@@ -78,12 +76,12 @@ export function ContactSection() {
             <CopyButton value={site.hr.email} label="HR email address" />
           </div>
         </Reveal>
-        <Reveal className="mt-6 grid overflow-hidden rounded-2xl border border-navy/10 bg-paper lg:grid-cols-[1fr_1.6fr]">
-          <div className="p-6 sm:p-8">
-            <div className="bg-brand-gradient inline-flex h-12 w-12 items-center justify-center rounded-xl text-white">
-              <Icon name="pin" />
-            </div>
-            <h3 className="mt-4 font-display text-xl font-bold text-navy">Our office</h3>
+        <Reveal className={`${cardClass} mt-5 flex flex-col gap-4 sm:flex-row sm:items-center`}>
+          <div className="bg-brand-gradient inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-white">
+            <Icon name="pin" />
+          </div>
+          <div className="min-w-0 flex-1">
+            <h3 className="font-display text-xl font-bold text-navy">Our office</h3>
             <address className="mt-2 not-italic leading-relaxed text-slate">
               {site.name}
               <br />
@@ -94,13 +92,6 @@ export function ContactSection() {
               {site.address.region} {site.address.postalCode}
             </address>
           </div>
-          <iframe
-            title="Niyosoft Technologies location on Google Maps"
-            src={mapSrc}
-            className="h-80 w-full border-0 lg:h-full lg:min-h-80"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
         </Reveal>
       </div>
     </section>
