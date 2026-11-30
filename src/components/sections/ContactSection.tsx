@@ -76,23 +76,6 @@ export function ContactSection() {
             <CopyButton value={site.hr.email} label="HR email address" />
           </div>
         </Reveal>
-        <Reveal className={`${cardClass} mt-5 flex flex-col gap-4 sm:flex-row sm:items-center`}>
-          <div className="bg-brand-gradient inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-white">
-            <Icon name="pin" />
-          </div>
-          <div className="min-w-0 flex-1">
-            <h3 className="font-display text-xl font-bold text-navy">Our office</h3>
-            <address className="mt-2 not-italic leading-relaxed text-slate">
-              {site.name}
-              <br />
-              {site.address.street}
-              <br />
-              {site.address.locality}, {site.address.district}
-              <br />
-              {site.address.region} {site.address.postalCode}
-            </address>
-          </div>
-        </Reveal>
       </div>
     </section>
   );
