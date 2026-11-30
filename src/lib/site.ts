@@ -94,6 +94,12 @@ export const developers: readonly TeamMember[] = [
     photo: "/images/radha-krishnan.webp",
     bio: "Radha keeps projects on track as Scrum Master, running sprints and keeping the team and clients in step. As an ETL and AI Prompt Analyst, he moves and prepares business data and designs the prompts behind our AI tools.",
   },
+  {
+    name: "Sam John Edwin Raj J",
+    role: "Commercial Ad Film Maker",
+    photo: "/images/sam-john-edwin-raj.webp",
+    bio: "Sam is a commercial ad film maker who creates the films and promo videos that show our clients' businesses at their best.",
+  },
 ];
 
 export const fullAddress = `${site.address.street}, ${site.address.locality}, ${site.address.district}, ${site.address.region} ${site.address.postalCode}`;
