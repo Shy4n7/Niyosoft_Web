@@ -1,4 +1,4 @@
-export type IconName = "phone" | "globe" | "cart" | "card" | "wrench" | "grid" | "bot" | "chart" | "bolt";
+export type IconName = "phone" | "globe" | "cart" | "card" | "wrench" | "grid" | "bot" | "chart" | "bolt" | "layout" | "server" | "database";
 
 export type Service = {
   slug: string;
@@ -55,7 +55,7 @@ export const services: readonly Service[] = [
     title: "AI Chatbots & Assistants",
     shortTitle: "AI Chatbots",
     summary: "Chatbots that answer questions from your documents, products or data, on your website or WhatsApp.",
-    points: ["Website and WhatsApp chatbots", "Answers from your PDFs and data", "Ask your database in plain language", "Secure, staff-only access"],
+    points: ["Website and WhatsApp chatbots", "Answers from your PDFs and data", "Ask your database in plain language", "Prompt design and testing", "Secure, staff-only access"],
     icon: "bot",
   },
   {
@@ -73,6 +73,30 @@ export const services: readonly Service[] = [
     summary: "Let routine work run itself, with statements, reminders and alerts sent automatically.",
     points: ["WhatsApp bills and statements", "Payment reminders", "Daily summaries", "Automated reports"],
     icon: "bolt",
+  },
+  {
+    slug: "ui-design",
+    title: "UI & Frontend Design",
+    shortTitle: "UI Design",
+    summary: "Clean, responsive screens for websites and apps, built to be easy to use on every phone and computer.",
+    points: ["Responsive web interfaces", "App screens from designs", "Dashboards and admin panels", "Accessibility and speed"],
+    icon: "layout",
+  },
+  {
+    slug: "backend-apis",
+    title: "Backend & API Development",
+    shortTitle: "Backend & APIs",
+    summary: "The secure systems behind your apps: databases, business logic and connections to the tools you already use.",
+    points: ["Databases and server logic", "APIs for apps and websites", "Payment and WhatsApp integrations", "Security and backups"],
+    icon: "server",
+  },
+  {
+    slug: "data-engineering",
+    title: "Data Engineering & ETL",
+    shortTitle: "Data & ETL",
+    summary: "Move, clean and organise your business data so reports, dashboards and AI tools can rely on it.",
+    points: ["Data migration and cleaning", "ETL pipelines", "Combining data from several systems", "Report-ready data"],
+    icon: "database",
   },
   {
     slug: "it-support",

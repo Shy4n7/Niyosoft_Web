@@ -6,7 +6,7 @@ test.describe("Services", () => {
     const home = new HomePage(page);
     await home.goto("#services");
 
-    await expect(home.serviceCards).toHaveCount(9);
+    await expect(home.serviceCards).toHaveCount(12);
     for (const card of await home.serviceCards.all()) {
       await expect(card).toHaveAttribute("aria-expanded", "false");
     }
