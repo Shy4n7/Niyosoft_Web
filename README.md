@@ -39,4 +39,4 @@ npx wrangler pages deploy out --project-name niyosoft
 ## After launch
 
 - Add the site to Google Search Console and submit `/sitemap.xml`.
-- Create a Google Business Profile for the Pollachi office.
+- Create a Google Business Profile for the office.

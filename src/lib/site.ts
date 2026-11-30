@@ -4,9 +4,9 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://niyosoft.in",
   tagline: "Transforming Enterprises through Digital Innovation",
   description:
-    "Niyosoft Technologies is a software company in Pollachi, Coimbatore building mobile apps, websites, online ordering and payment solutions, and providing software installation and IT support.",
+    "Niyosoft Technologies is a software company building mobile apps, websites, online ordering and payment solutions, and providing software installation and IT support.",
   founder: "Ashok Thomas",
-  foundedDate: "2021-01-14",
+  foundedDate: "2021",
   foundedYear: 2021,
   udyam: "UDYAM-TN-03-0129180",
   phone: "+91 79041 53087",
@@ -25,19 +25,19 @@ export const site = {
       {
         role: "Recruitment Manager",
         company: "TechStar Group",
-        period: "Sep 2021 to Mar 2023",
-        summary: "Ran HR operations and vendor management for the Coimbatore branch, and single-handedly hired 35 technically strong recruiters.",
+        period: "2021 to 2023",
+        summary: "Ran HR operations and vendor management for the branch, and single-handedly hired 35 technically strong recruiters.",
       },
       {
         role: "Senior HR Executive",
         company: "IDC Technologies Solutions India Pvt Ltd",
-        period: "Jan 2019 to Sep 2021",
-        summary: "Handled recruitment and HR administration for the Coimbatore branch, from sourcing on Naukri and LinkedIn to onboarding, benefits and employee engagement.",
+        period: "2019 to 2021",
+        summary: "Handled recruitment and HR administration for the branch, from sourcing on Naukri and LinkedIn to onboarding, benefits and employee engagement.",
       },
       {
         role: "Sourcing and Admin Executive",
         company: "Themesoft Inc",
-        period: "Nov 2017 to Dec 2018",
+        period: "2017 to 2018",
         summary: "Managed office administration and employee records, and sourced and scheduled candidates for internal hiring.",
       },
     ],
@@ -110,5 +110,6 @@ export const navLinks: readonly NavLink[] = [
   { href: "/#services", label: "Services", section: "services" },
   { href: "/projects/", label: "Projects" },
   { href: "/#about", label: "About Us", section: "about" },
+  { href: "/#videos", label: "Videos", section: "videos" },
   { href: "/#contact", label: "Contact", section: "contact" },
 ];

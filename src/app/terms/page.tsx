@@ -9,9 +9,9 @@ const sections = [
   { heading: "Services", body: "Project scope, pricing, timelines and deliverables are agreed separately with each client in writing before work begins." },
   { heading: "Intellectual property", body: `The ${site.name} name, logo and website content belong to ${site.name} and may not be reused without permission.` },
   { heading: "Limitation of liability", body: "We keep the information on this website accurate and up to date, but it is provided as is and may change without notice." },
-  { heading: "Governing law", body: "These terms are governed by the laws of India, and any disputes fall under the jurisdiction of the courts in Coimbatore, Tamil Nadu." },
+  { heading: "Governing law", body: "These terms are governed by the laws of India, and any disputes fall under the jurisdiction of the courts in India." },
 ] as const;
 
 export default function TermsPage() {
-  return <LegalPage title="Terms of Service" updated="11 November 2026" sections={sections} />;
+  return <LegalPage title="Terms of Service" updated="2026" sections={sections} />;
 }
