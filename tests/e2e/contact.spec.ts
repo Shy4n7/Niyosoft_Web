@@ -38,12 +38,13 @@ test.describe("Contact", () => {
     }
   });
 
-  test("office address is shown and there is no embedded map", async ({ page }) => {
+  test("contact section has no office card and no embedded map", async ({ page }) => {
     const home = new HomePage(page);
     await home.goto("#contact");
     const contact = home.section("contact");
 
-    await expect(contact.locator("address")).toContainText("Pollachi");
+    await expect(contact.getByRole("heading", { name: "Our office" })).toHaveCount(0);
+    await expect(contact.locator("address")).toHaveCount(0);
     await expect(page.locator("iframe")).toHaveCount(0);
   });
 
