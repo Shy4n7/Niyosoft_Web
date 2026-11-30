@@ -95,6 +95,12 @@ export const developers: readonly TeamMember[] = [
     bio: "Radha keeps projects on track as Scrum Master, running sprints and keeping the team and clients in step. As an ETL and AI Prompt Analyst, he moves and prepares business data and designs the prompts behind our AI tools.",
   },
   {
+    name: "Karthikeyan V",
+    role: "SAP & ERP Consultant, Web Developer",
+    photo: "/images/karthikeyan-v.webp",
+    bio: "Karthikeyan brings over 26 years of business experience, from pharmaceutical sales and insurance sales management to SAP Sales and Distribution consulting at VGN Projects. At Niyosoft he connects what a business needs with what the software does, drawing on ERP, Tally and order-to-cash know-how along with Python, HTML, CSS and JavaScript. That helps us build billing, inventory and ordering systems that fit how shops and traders really work.",
+  },
+  {
     name: "Sam John Edwin Raj J",
     role: "Commercial Ad Film Maker",
     photo: "/images/sam-john-edwin-raj.webp",
