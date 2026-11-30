@@ -98,7 +98,7 @@ export const developers: readonly TeamMember[] = [
     name: "Sam John Edwin Raj J",
     role: "Commercial Ad Film Maker",
     photo: "/images/sam-john-edwin-raj.webp",
-    bio: "Sam is a commercial ad film maker who creates the films and promo videos that show our clients' businesses at their best.",
+    bio: "Sam is a commercial ad film maker who turns a business's story into films and promo videos people want to watch. He plans, shoots and edits the ads, shop films and reels that show our clients' work at its best, and pairs them with the software we build.",
   },
 ];
 
