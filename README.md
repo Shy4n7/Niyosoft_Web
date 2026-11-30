@@ -29,6 +29,8 @@ The site URL defaults to `https://niyosoft.in`. If you register a different doma
 4. Build settings: framework preset `Next.js (Static HTML Export)`, build command `npm run build`, output directory `out`.
 5. After the first deploy: project > Custom domains > add the domain (and `www`).
 
+Production deploys come from `master` through Cloudflare Workers Builds (build `npm run build`, deploy `npx wrangler deploy`). Set the project's production branch to `master`.
+
 Manual deploy without Git:
 
 ```bash
