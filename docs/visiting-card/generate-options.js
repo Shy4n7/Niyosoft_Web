@@ -16,7 +16,7 @@ const contacts = (extra = '') => `<ul class="contacts ${extra}">${phones}${mail}
 const lockup = (u, cls = '') =>
   `<div class="lk ${cls}" style="--u:${u}mm"><img src="assets/logo-mark.png" alt=""><div class="t"><div class="n">NIYOSOFT</div><div class="s">TECHNOLOGIES</div></div></div>`;
 const person = (cls = '') =>
-  `<div class="person ${cls}"><h1>Ashok Thomas</h1><div class="role">Founder</div><div class="co">Niyosoft Technologies</div></div>`;
+  `<div class="person ${cls}"><h1>Niyosoft Technologies</h1><div class="role">Software, apps &amp; IT services</div></div>`;
 const qr = (cls = '') => `<div class="qr ${cls}"><img src="assets/qr.svg" alt="QR code for niyosoft.in"><span>SCAN TO VISIT</span></div>`;
 
 const mosaicColors = ['#0b1a5c','#0a2a8f','#0a2a8f','#0a3aa6','#0a3aa6','#0a4fd6','#0a2a8f','#0a3aa6','#0a4fd6','#0b3fb8','#0a4fd6','#0779a6','#0a3aa6','#0a4fd6','#0a86ad','#0779a6','#18c8e6','#0a86ad'];
@@ -27,9 +27,9 @@ const corner = `<svg class="corner" viewBox="0 0 30 22" aria-hidden="true"><poly
 const wave = `<svg class="wave" viewBox="0 0 90 50" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#0a4fd6"/><stop offset="1" stop-color="#18c8e6"/></linearGradient></defs><path d="M0 43 C 20 36, 40 50, 60 43 S 84 38, 90 41 V50 H0 Z" fill="#0b1a5c" opacity=".22"/><path d="M0 38 C 18 30, 36 46, 56 38 S 82 30, 90 34 V50 H0 Z" fill="url(#wg)"/></svg>`;
 const waveSmall = `<svg class="wave" viewBox="0 0 90 12" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wg2" x1="0" x2="1"><stop offset="0" stop-color="#0a4fd6"/><stop offset="1" stop-color="#18c8e6"/></linearGradient></defs><path d="M0 4 C 18 0, 34 9, 56 4 S 82 0, 90 3 V12 H0 Z" fill="url(#wg2)"/></svg>`;
 const dots = '<span class="dots"><i></i><i></i><i></i></span>';
-const codeLines = `<span class="k">const</span> <span class="p">founder</span> <span class="c">=</span> <span class="c">{</span>
-  <span class="p">name</span><span class="c">:</span>  <span class="s">"Ashok Thomas"</span><span class="c">,</span>
-  <span class="p">role</span><span class="c">:</span>  <span class="s">"Founder"</span><span class="c">,</span>
+const codeLines = `<span class="k">const</span> <span class="p">company</span> <span class="c">=</span> <span class="c">{</span>
+  <span class="p">name</span><span class="c">:</span>  <span class="s">"Niyosoft Technologies"</span><span class="c">,</span>
+  <span class="p">focus</span><span class="c">:</span> <span class="s">"Software, apps &amp; IT"</span><span class="c">,</span>
   <span class="p">phone</span><span class="c">:</span> <span class="s">"+91 79041 53087"</span><span class="c">,</span>
   <span class="p">alt</span><span class="c">:</span>   <span class="s">"+91 73394 56476"</span><span class="c">,</span>
   <span class="p">email</span><span class="c">:</span> <span class="s">"niyosofttechnologies@gmail.com"</span><span class="c">,</span>
@@ -52,7 +52,7 @@ const options = [
     back: `<div class="card a-back" id="a-back"><div class="stripe"></div><div class="col">${person()}${contacts()}</div>${qr('r')}</div>`,
   },
   {
-    id: 'b', title: 'Option B: Split', note: 'White logo side with a blue services panel. Back has a gradient name band.',
+    id: 'b', title: 'Option B: Split', note: 'White logo side with a blue services panel. Back has a gradient heading band.',
     front: `<div class="card b-front" id="b-front"><div class="logoside">${lockup(12)}</div><div class="panel"><i class="f f1"></i><i class="f f2"></i><i class="f f3"></i><div class="ptxt"><div class="k">WHAT WE BUILD</div><ul><li>Mobile Apps</li><li>Websites</li><li>Ordering &amp; Payments</li><li>IT Support &amp; Setup</li></ul></div></div></div>`,
     back: `<div class="card b-back" id="b-back"><div class="band">${person()}<div class="chip"><img src="assets/logo-mark.png" alt=""></div></div><div class="body">${contacts()}</div>${qr('r')}</div>`,
   },
@@ -84,7 +84,7 @@ const options = [
   {
     id: 'h', title: 'Option H: Developer', note: 'For a software company: a terminal window holding the lockup, and a back written as code.',
     front: `<div class="card h-front" id="h-front"><pre class="bgcode">${bgCode}</pre><div class="win"><div class="bar">${dots}<span class="ttl">niyosoft.in</span></div><div class="wb">${lockup(11.5)}</div></div><div class="prompt">&gt; Transforming Enterprises through Digital Innovation<b>_</b></div></div>`,
-    back: `<div class="card h-back" id="h-back"><div class="panel"><div class="bar">${dots}<span class="ttl">founder.ts</span></div><pre class="code">${codeLines}</pre>${qr('r')}</div></div>`,
+    back: `<div class="card h-back" id="h-back"><div class="panel"><div class="bar">${dots}<span class="ttl">contact.ts</span></div><pre class="code">${codeLines}</pre>${qr('r')}</div></div>`,
   },
   {
     id: 'i', title: 'Option I: Waves', note: 'Soft gradient waves, with the services listed along the bottom of the back.',
@@ -112,24 +112,24 @@ const options = [
     back: `<div class="card m-back" id="m-back">${wedgeBack}<div class="col">${person()}<div class="hair"></div>${contacts()}</div>${qr('r')}</div>`,
   },
   {
-    id: 'n', title: 'Option N: Portrait', note: 'Vertical 50 x 90 mm card. Logo-led front, navy name header on the back.',
+    id: 'n', title: 'Option N: Portrait', note: 'Vertical 50 x 90 mm card. Logo-led front, navy header on the back.',
     front: `<div class="card portrait n-front" id="n-front"><div class="lkw">${lockup(13)}</div><div class="tag">Transforming Enterprises<br>through Digital Innovation</div><div class="bar"></div></div>`,
-    back: `<div class="card portrait n-back" id="n-back"><div class="hd"><h1>Ashok Thomas</h1><div class="role">Founder</div></div><ul class="contacts">${row('phone', '<b>+91 79041 53087</b><br>+91 73394 56476')}${mail}${web}${row('pin', '2/281A, Selvaganapathy Nagar,<br>Unjavelampatti, Pollachi,<br>Coimbatore, Tamil Nadu 642003', 'addr')}</ul>${qr('c')}</div>`,
+    back: `<div class="card portrait n-back" id="n-back"><div class="hd"><h1>Niyosoft<br>Technologies</h1><div class="role">Software, apps &amp; IT</div></div><ul class="contacts">${row('phone', '<b>+91 79041 53087</b><br>+91 73394 56476')}${mail}${web}${row('pin', '2/281A, Selvaganapathy Nagar,<br>Unjavelampatti, Pollachi,<br>Coimbatore, Tamil Nadu 642003', 'addr')}</ul>${qr('c')}</div>`,
   },
   {
     id: 'o', title: 'Option O: Swiss grid', note: 'Editorial layout: labelled fields and hairlines instead of icons.',
     front: `<div class="card o-front" id="o-front"><div class="lkp">${lockup(10, 'h')}</div><div class="foot"><div><span>Est.</span>2021</div><div><span>Based in</span>Pollachi, Coimbatore</div><div><span>Online</span>niyosoft.in</div></div></div>`,
-    back: `<div class="card o-back" id="o-back"><div class="left"><h1>Ashok<br>Thomas</h1><div class="role">Founder</div><img class="q" src="assets/qr.svg" alt="QR code for niyosoft.in"></div><dl class="right"><div><dt>Phone</dt><dd>+91 79041 53087<br>+91 73394 56476</dd></div><div><dt>Email</dt><dd>niyosofttechnologies@gmail.com</dd></div><div><dt>Web</dt><dd>niyosoft.in</dd></div><div><dt>Office</dt><dd>2/281A, Selvaganapathy Nagar,<br>Unjavelampatti, Pollachi,<br>Coimbatore, Tamil Nadu 642003</dd></div></dl></div>`,
+    back: `<div class="card o-back" id="o-back"><div class="left"><img class="mk" src="assets/logo-mark.png" alt=""><div class="role">Software,<br>apps &amp; IT<br>services</div><img class="q" src="assets/qr.svg" alt="QR code for niyosoft.in"></div><dl class="right"><div><dt>Phone</dt><dd>+91 79041 53087<br>+91 73394 56476</dd></div><div><dt>Email</dt><dd>niyosofttechnologies@gmail.com</dd></div><div><dt>Web</dt><dd>niyosoft.in</dd></div><div><dt>Office</dt><dd>2/281A, Selvaganapathy Nagar,<br>Unjavelampatti, Pollachi,<br>Coimbatore, Tamil Nadu 642003</dd></div></dl></div>`,
   },
   {
-    id: 'p', title: 'Option P: Executive', note: 'Name and contacts on the front with the logo. The back carries the company statement.',
-    front: `<div class="card p-front" id="p-front"><div class="lkp">${lockup(8.5, 'h')}</div><div class="who"><h1>Ashok Thomas</h1><div class="role">Founder</div></div><div class="ct">+91 79041 53087<br>+91 73394 56476<br>niyosofttechnologies@gmail.com<br>niyosoft.in<br><span>Pollachi, Coimbatore 642003</span></div><div class="rule"></div></div>`,
+    id: 'p', title: 'Option P: Executive', note: 'Contacts on the front with the logo. The back carries the company statement.',
+    front: `<div class="card p-front" id="p-front"><div class="lkp">${lockup(8.5, 'h')}</div><div class="who"><div class="role">Software<br>Mobile apps<br>IT services</div></div><div class="ct">+91 79041 53087<br>+91 73394 56476<br>niyosofttechnologies@gmail.com<br>niyosoft.in<br><span>Pollachi, Coimbatore 642003</span></div><div class="rule"></div></div>`,
     back: `<div class="card p-back" id="p-back"><div class="chip"><img src="assets/logo-mark.png" alt=""></div><div class="stmt">Transforming Enterprises<br><em>through Digital Innovation.</em></div><div class="ft"><span>NIYOSOFT TECHNOLOGIES</span><span class="u">niyosoft.in</span></div></div>`,
   },
   {
     id: 'q', title: 'Option Q: Square', note: 'A 65 x 65 mm square card with a fine inset frame. Everything centred.',
     front: `<div class="card square q-front" id="q-front"><div class="frame"></div>${lockup(16)}<div class="est">EST. 2021</div></div>`,
-    back: `<div class="card square q-back" id="q-back"><h1>Ashok Thomas</h1><div class="role">Founder</div><div class="hair"></div><p class="lines"><b>+91 79041 53087</b> &nbsp;|&nbsp; +91 73394 56476<br>niyosofttechnologies@gmail.com<br>niyosoft.in</p><p class="addr">2/281A, Selvaganapathy Nagar, Unjavelampatti,<br>Pollachi, Coimbatore, Tamil Nadu 642003</p><img class="q" src="assets/qr.svg" alt="QR code for niyosoft.in"></div>`,
+    back: `<div class="card square q-back" id="q-back"><h1>Niyosoft Technologies</h1><div class="role">Software, apps &amp; IT services</div><div class="hair"></div><p class="lines"><b>+91 79041 53087</b> &nbsp;|&nbsp; +91 73394 56476<br>niyosofttechnologies@gmail.com<br>niyosoft.in</p><p class="addr">2/281A, Selvaganapathy Nagar, Unjavelampatti,<br>Pollachi, Coimbatore, Tamil Nadu 642003</p><img class="q" src="assets/qr.svg" alt="QR code for niyosoft.in"></div>`,
   },
 ];
 
@@ -376,7 +376,7 @@ const css = `
   .n-front .tag { position: absolute; left: 0; right: 0; bottom: 9mm; text-align: center; font-size: 2.2mm; line-height: 1.45; color: var(--slate); }
   .n-front .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 1.2mm; background: linear-gradient(90deg, var(--brand), var(--sky)); }
   .n-back { background: #fff; }
-  .n-back .hd { background: var(--ink); height: 23mm; padding: 7mm 5.5mm 0; position: relative; }
+  .n-back .hd { background: var(--ink); height: 27mm; padding: 7mm 5.5mm 0; position: relative; }
   .n-back .hd::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: .8mm; background: linear-gradient(90deg, var(--brand), var(--sky)); }
   .n-back h1 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 4.6mm; color: #fff; line-height: 1.1; }
   .n-back .role { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 2.2mm; letter-spacing: .18em; text-transform: uppercase; color: var(--sky); margin-top: 1.2mm; }
@@ -394,6 +394,8 @@ const css = `
   .o-back .left { position: relative; }
   .o-back h1 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 4.6mm; line-height: 1.08; color: var(--navy); }
   .o-back .role { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 2.1mm; letter-spacing: .18em; text-transform: uppercase; color: var(--teal); margin-top: 1.4mm; }
+  .o-back .mk { height: 11mm; width: auto; display: block; margin-bottom: 2.6mm; }
+  .o-back .role { line-height: 1.6; }
   .o-back .q { position: absolute; left: 0; bottom: 0; width: 12mm; height: 12mm; }
   .o-back .right { border-left: .25mm solid var(--navy); padding-left: 4mm; display: grid; align-content: start; }
   .o-back .right > div { padding: 1mm 0; border-bottom: .15mm solid #d8dcea; }
@@ -407,6 +409,7 @@ const css = `
   .p-front .who { position: absolute; left: 7mm; bottom: 7mm; }
   .p-front h1 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 4.8mm; color: var(--navy); line-height: 1.1; }
   .p-front .role { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 2.2mm; letter-spacing: .18em; text-transform: uppercase; color: var(--teal); margin-top: 1.2mm; }
+  .p-front .role { line-height: 1.7; margin-top: 0; }
   .p-front .ct { position: absolute; right: 7mm; bottom: 7mm; text-align: right; font-size: 2.2mm; line-height: 1.45; color: var(--ink); }
   .p-front .ct span { color: var(--slate); }
   .p-front .rule { position: absolute; right: 7mm; top: 7mm; width: 12mm; height: 1mm; background: linear-gradient(90deg, var(--brand), var(--sky)); }
@@ -424,7 +427,7 @@ const css = `
   .q-front .est { margin-top: 5mm; font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 1.8mm; letter-spacing: .35em; padding-left: .35em; color: var(--teal); }
   .q-back { background: #fff; text-align: center; padding-top: 7.5mm; }
   .q-back::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1.2mm; background: linear-gradient(90deg, var(--brand), var(--sky)); }
-  .q-back h1 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 4.8mm; color: var(--navy); line-height: 1.1; }
+  .q-back h1 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 4.1mm; color: var(--navy); line-height: 1.1; }
   .q-back .role { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 2.1mm; letter-spacing: .2em; padding-left: .2em; text-transform: uppercase; color: var(--teal); margin-top: 1.2mm; }
   .q-back .hair { width: 8mm; height: .3mm; background: var(--brand); margin: 3mm auto; }
   .q-back .lines { font-size: 2.3mm; line-height: 1.5; color: var(--ink); }
