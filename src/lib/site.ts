@@ -109,6 +109,7 @@ export const developers: readonly TeamMember[] = [
   {
     name: "Samuel Gurudas",
     role: "Video & Content Strategist, UX Designer",
+    photo: "/images/samuel-gurudas.webp",
     bio: "Samuel has over 20 years of experience in UX design, product strategy and business storytelling, across startups, enterprise products, AI and healthcare. At Niyosoft the focus is on how our products look and feel, with clear interfaces and websites, and on the podcasts and founder videos that help clients build trust and be seen.",
   },
 ];
