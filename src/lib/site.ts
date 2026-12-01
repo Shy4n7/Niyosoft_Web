@@ -66,7 +66,7 @@ export const clients: readonly Client[] = [
   { name: "Galuku Exports India Pvt. Ltd.", logo: { src: "/images/client-galuku.webp", width: 216, height: 159 } },
 ];
 
-export type TeamMember = { name: string; role: string; photo: string; bio: string };
+export type TeamMember = { name: string; role: string; /** Shown as initials until a photo is added. */ photo?: string; bio: string };
 
 /** Developers shown in the auto-sliding "people who build it" carousel. */
 export const developers: readonly TeamMember[] = [
@@ -105,6 +105,11 @@ export const developers: readonly TeamMember[] = [
     role: "Commercial Ad Film Maker",
     photo: "/images/sam-john-edwin-raj.webp",
     bio: "Sam is a commercial ad film maker who turns a business's story into films and promo videos people want to watch. He plans, shoots and edits the ads, shop films and reels that show our clients' work at its best, and pairs them with the software we build.",
+  },
+  {
+    name: "Samuel Gurudas",
+    role: "Video & Content Strategist, UX Designer",
+    bio: "Samuel has over 20 years of experience in UX design, product strategy and business storytelling, across startups, enterprise products, AI and healthcare. At Niyosoft the focus is on how our products look and feel, with clear interfaces and websites, and on the podcasts and founder videos that help clients build trust and be seen.",
   },
 ];
 

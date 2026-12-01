@@ -1,4 +1,4 @@
-export type IconName = "phone" | "globe" | "cart" | "card" | "wrench" | "grid" | "bot" | "chart" | "bolt" | "server" | "database" | "film";
+export type IconName = "phone" | "globe" | "cart" | "card" | "wrench" | "grid" | "bot" | "chart" | "bolt" | "server" | "database" | "film" | "pen" | "mic";
 
 export type Service = {
   slug: string;
@@ -97,6 +97,22 @@ export const services: readonly Service[] = [
     summary: "Commercial films, shop videos and reels that show your business at its best, planned, shot and edited for you.",
     points: ["Commercial ad films", "Shop and product films", "Social media reels", "Scripting, shooting and editing"],
     icon: "film",
+  },
+  {
+    slug: "ux-design",
+    title: "UX & Product Design",
+    shortTitle: "UX Design",
+    summary: "Clear, easy-to-use screens for websites and apps, designed around your customers before a line of code is written.",
+    points: ["User research and wireframes", "UI design for web and mobile", "Website design and branding", "Usability testing"],
+    icon: "pen",
+  },
+  {
+    slug: "podcast-video",
+    title: "Podcast & Video Content",
+    shortTitle: "Podcasts & Video",
+    summary: "Podcasts and founder videos that build trust in your business, produced, edited and repurposed for every channel.",
+    points: ["Podcast production", "Founder and business videos", "Video editing and repurposing", "Brand storytelling"],
+    icon: "mic",
   },
   {
     slug: "it-support",

@@ -113,14 +113,28 @@ export function TeamSlider() {
               >
                 <figure className="relative mx-auto w-full max-w-64">
                   <div className="bg-brand-gradient absolute -bottom-3 -right-3 h-full w-full rounded-3xl" aria-hidden="true" />
-                  <Image
-                    src={person.photo}
-                    alt={`${person.name}, ${person.role} at ${site.name}`}
-                    width={640}
-                    height={640}
-                    sizes="256px"
-                    className="relative aspect-square h-auto w-full rounded-3xl border border-navy/10 bg-white object-cover"
-                  />
+                  {person.photo ? (
+                    <Image
+                      src={person.photo}
+                      alt={`${person.name}, ${person.role} at ${site.name}`}
+                      width={640}
+                      height={640}
+                      sizes="256px"
+                      className="relative aspect-square h-auto w-full rounded-3xl border border-navy/10 bg-white object-cover"
+                    />
+                  ) : (
+                    <div
+                      role="img"
+                      aria-label={`${person.name}, ${person.role} at ${site.name}`}
+                      className="relative flex aspect-square w-full items-center justify-center rounded-3xl border border-navy/10 bg-white font-display text-6xl font-bold text-brand"
+                    >
+                      {person.name
+                        .split(" ")
+                        .slice(0, 2)
+                        .map((part) => part[0])
+                        .join("")}
+                    </div>
+                  )}
                 </figure>
                 <div className="text-center md:text-left">
                   <p className="text-sm font-semibold uppercase tracking-[0.14em] text-brand">{person.role}</p>
