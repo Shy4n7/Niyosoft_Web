@@ -7,7 +7,7 @@ const organization = {
   "@id": `${site.url}/#organization`,
   name: site.name,
   url: site.url,
-  logo: `${site.url}/images/logo-mark.png`,
+  logo: `${site.url}/images/logo-full.png`,
   image: `${site.url}/opengraph-image.png`,
   description: site.description,
   telephone: [site.phone, site.phone2],
