@@ -23,9 +23,11 @@ const jakarta = localFont({
   variable: "--font-jakarta",
 });
 
+const homeTitle = `Billing Software, Mobile Apps & Websites | ${site.name}`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | Software, Apps & IT Services`, template: `%s | ${site.name}` },
+  title: { default: homeTitle, template: `%s | ${site.name}` },
   description: site.description,
   keywords: [
     "Niyosoft Technologies",
@@ -38,8 +40,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: site.name }],
   alternates: { canonical: "/" },
-  openGraph: { type: "website", locale: "en_IN", siteName: site.name, url: "/", title: site.name, description: site.description },
-  twitter: { card: "summary_large_image", title: site.name, description: site.description },
+  openGraph: { type: "website", locale: "en_IN", siteName: site.name, url: "/", title: homeTitle, description: site.description },
+  twitter: { card: "summary_large_image", title: homeTitle, description: site.description },
   robots: { index: true, follow: true },
 };
 

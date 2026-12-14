@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { services } from "@/lib/services";
 import { Icon } from "../Icon";
@@ -67,6 +68,13 @@ export function ServicesGrid() {
                         </li>
                       ))}
                     </ul>
+                    <Link
+                      href={`/services/${service.slug}/`}
+                      tabIndex={expanded ? undefined : -1}
+                      className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand"
+                    >
+                      More about {service.shortTitle} <Icon name="arrow" className="h-4 w-4" />
+                    </Link>
                   </div>
                 </div>
               </div>

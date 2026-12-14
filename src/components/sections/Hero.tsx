@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { site } from "@/lib/site";
 import { Icon } from "../Icon";
 import { ServiceOrbit } from "./ServiceOrbit";
 
@@ -12,10 +13,10 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 pb-20 pt-20 sm:px-6 md:pb-28 md:pt-28 lg:grid-cols-[1.25fr_0.75fr]">
         <div className="text-center lg:text-left">
           <p className="inline-flex rounded-full border border-navy/10 bg-white/70 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-brand">
-            Niyosoft Technologies
+            {site.tagline}
           </p>
           <h1 className="mt-6 font-display text-4xl font-bold tracking-[-0.015em] leading-[1.1] text-navy sm:text-5xl xl:text-6xl">
-            Transforming Enterprises through <span className="text-gradient sm:whitespace-nowrap">Digital Innovation</span>
+            Billing software, apps and websites <span className="text-gradient sm:whitespace-nowrap">built for your business</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-slate lg:mx-0">
             We build mobile apps, websites and software that solve real business problems, from online ordering and payments to IT setup and support.
