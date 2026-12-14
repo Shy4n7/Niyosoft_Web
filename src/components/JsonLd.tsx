@@ -1,4 +1,5 @@
-import { site } from "@/lib/site";
+import { services } from "@/lib/services";
+import { fullAddress, site } from "@/lib/site";
 
 const organization = {
   "@context": "https://schema.org",
@@ -22,6 +23,15 @@ const organization = {
     addressCountry: site.address.country,
   },
   areaServed: "IN",
+  hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`,
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Services",
+    itemListElement: services.map((service) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: service.title, url: `${site.url}/services/${service.slug}/` },
+    })),
+  },
 };
 
 export function JsonLd() {
