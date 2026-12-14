@@ -24,11 +24,13 @@ const jakarta = localFont({
 });
 
 const homeTitle = `Billing Software, Mobile Apps & Websites | ${site.name}`;
+const homeDescription =
+  "Niyosoft Technologies builds billing and inventory software, mobile apps, websites, online ordering and payments for businesses, and provides IT support.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: homeTitle, template: `%s | ${site.name}` },
-  description: site.description,
+  description: homeDescription,
   keywords: [
     "Niyosoft Technologies",
     "software company Pollachi",
@@ -40,8 +42,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: site.name }],
   alternates: { canonical: "/" },
-  openGraph: { type: "website", locale: "en_IN", siteName: site.name, url: "/", title: homeTitle, description: site.description },
-  twitter: { card: "summary_large_image", title: homeTitle, description: site.description },
+  openGraph: { type: "website", locale: "en_IN", siteName: site.name, url: "/", title: homeTitle, description: homeDescription },
+  twitter: { card: "summary_large_image", title: homeTitle, description: homeDescription },
   robots: { index: true, follow: true },
 };
 
