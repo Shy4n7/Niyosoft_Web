@@ -6,6 +6,7 @@ const organization = {
   "@type": "LocalBusiness",
   "@id": `${site.url}/#organization`,
   name: site.name,
+  alternateName: ["Niyosoft", "NIYOSOFT TECHNOLOGIES"],
   url: site.url,
   logo: `${site.url}/images/logo-full.png`,
   image: `${site.url}/opengraph-image.png`,
@@ -34,6 +35,17 @@ const organization = {
   },
 };
 
+/** Tells Google the site's own name, so results show "Niyosoft Technologies". */
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${site.url}/#website`,
+  name: site.name,
+  alternateName: ["Niyosoft", "NIYOSOFT TECHNOLOGIES"],
+  url: `${site.url}/`,
+  publisher: { "@id": `${site.url}/#organization` },
+};
+
 export function JsonLd() {
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organization, website]) }} />;
 }
