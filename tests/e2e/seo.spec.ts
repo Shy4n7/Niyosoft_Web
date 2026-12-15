@@ -24,11 +24,13 @@ test.describe("SEO", () => {
   test("JSON-LD describes the local business", async ({ page }) => {
     await page.goto("/");
     const raw = await page.locator("script[type='application/ld+json']").textContent();
-    const data = JSON.parse(raw ?? "{}");
+    const [data, website] = JSON.parse(raw ?? "[]");
 
     expect(data["@type"]).toBe("LocalBusiness");
     expect(data.name).toBe("Niyosoft Technologies");
     expect(data.address.addressLocality).toBe("Pollachi");
+    expect(website["@type"]).toBe("WebSite");
+    expect(website.name).toBe("Niyosoft Technologies");
   });
 
   test("sitemap lists every page and robots points to it", async ({ request }) => {
