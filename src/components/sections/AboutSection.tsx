@@ -64,11 +64,11 @@ export function AboutSection() {
         <Reveal className="mt-16 grid gap-4 sm:grid-cols-2">
           <div className="rounded-2xl bg-paper p-6">
             <h4 className="font-display font-bold text-navy">Our mission</h4>
-            <p className="mt-2 text-sm leading-relaxed text-slate">To solve real problems for businesses through dependable, easy-to-use software.</p>
+            <p className="mt-2 text-sm leading-relaxed text-slate">To build software around the way each business already works, from billing and stock to online orders and payments, and to keep supporting it long after it goes live.</p>
           </div>
           <div className="rounded-2xl bg-paper p-6">
             <h4 className="font-display font-bold text-navy">Our vision</h4>
-            <p className="mt-2 text-sm leading-relaxed text-slate">To be the technology partner businesses trust to transform how they work.</p>
+            <p className="mt-2 text-sm leading-relaxed text-slate">To put dependable, modern software within reach of every business, from a single shop counter to a growing enterprise.</p>
           </div>
         </Reveal>
       </div>
