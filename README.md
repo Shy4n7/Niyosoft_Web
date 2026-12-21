@@ -1,6 +1,20 @@
 # Niyosoft Technologies Website
 
-Static Next.js + Tailwind site, exported to `out/` and hosted on Cloudflare Pages.
+**The company website for Niyosoft Technologies: a fast static site that explains the services and makes it easy to get in touch.**
+
+![Home page of the Niyosoft website](docs/home.png)
+
+## Features
+
+- Service cards, a project case study, team profiles and videos
+- Contact by phone, WhatsApp or email
+- Works with a keyboard and respects reduced-motion settings
+- Search setup: sitemap, structured data and share images
+- 35 end-to-end tests for desktop and mobile
+
+## Tech stack
+
+Next.js 15 (static export), React 19, TypeScript, Tailwind CSS 4, Playwright, Cloudflare Pages
 
 ## Develop
 
@@ -16,6 +30,13 @@ npm run build
 ```
 
 Output goes to `out/`. Business details (phone, email, address, domain) live in `src/lib/site.ts`; services in `src/lib/services.ts`.
+
+## Test
+
+```bash
+npx playwright install chromium
+npm run test:e2e
+```
 
 ## Domain
 
@@ -40,3 +61,13 @@ npx wrangler pages deploy out --project-name niyosoft
 
 - Add the site to Google Search Console and submit `/sitemap.xml`.
 - Create a Google Business Profile for the office.
+
+## What I learned
+
+- A static export keeps a business site fast and cheap to host.
+- End-to-end tests are worth it even for a small site. They cover the menu, slider and keyboard use on every change.
+- Keeping business details in one file makes updates safe.
+
+## License
+
+All rights reserved. The code, brand and photos belong to Niyosoft Technologies.

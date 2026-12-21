@@ -45,3 +45,6 @@ next-env.d.ts
 
 # cloudflare
 /.wrangler/
+
+# private client notes
+/docs/clients/
